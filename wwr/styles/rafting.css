@@ -147,7 +147,7 @@ section p {
     width: 100%;
 }
 
-.hero > img {
+.hero img {
     display: block;
     width: 100%;
     height: auto;
@@ -164,7 +164,8 @@ section p {
     color: var(--white-color);
 }
 
-.hero-article {
+.hero article {
+    float: right;
     position: absolute;
     bottom: 15px;
     left: 5%;
@@ -185,7 +186,7 @@ section p {
     line-height: 1.4;
 }
 
-.hero-article img {
+.hero article img {
     float: right;
     width: 100px;
     height: auto;
