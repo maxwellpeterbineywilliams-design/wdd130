@@ -347,6 +347,7 @@ main > h1 {
 
 .contact-form button:hover {
     background-color: var(--accent2-color);
+    color: var(--accent1-color);
 }
 
 .employees {
